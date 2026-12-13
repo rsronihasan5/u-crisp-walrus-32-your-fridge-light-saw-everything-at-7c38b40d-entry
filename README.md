@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/rsronihasan5/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d-entry/reward.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
 An entry for the make.fun competition
-[Your Fridge Light Saw Everything at 3 A.M.](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d).
+[Your Fridge Light Saw Everything at 3 A.M.](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+([bounty page](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)).
 
 `main.py` (Python standard library only) writes one line of 160
 characters or fewer, spoken by the fridge light at 3 a.m., to
